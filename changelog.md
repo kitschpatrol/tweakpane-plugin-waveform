@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.4-fork.3] - 2026-12-02
+
+### Documentation
+
+- Update the README’s guidance on unsolicited pull requests and document `chagent` as the changelog tool.
+
+### Maintenance
+
+- Update development dependencies, including `@kitschpatrol/shared-config` 8.15, `stylelint-config-standard-scss` 18, `chagent` 0.8, Sass, Vite, and Vitest.
+- Remove local changelog and `chagent` exclusions now covered by the shared ESLint, CSpell, and Knip configs.
+- Update the pinned pnpm version to 12.25.1.
+- Update `github-action-skill-to-pr` to 1.3.1 in the dependency update workflow and add `.claude/skills` to pnpm’s skill directories.
+
 ## [1.0.4-fork.2] - 2026-11-11
 
 ### Added
@@ -163,3 +178,4 @@ No notable changes.
 [1.0.4-beta.3]: https://github.com/kitschpatrol/tweakpane-plugin-waveform/compare/1.0.4-beta.2...1.0.4-beta.3
 [1.0.4-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-waveform/compare/1.0.4-beta.3...1.0.4-fork.1
 [1.0.4-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-waveform/compare/1.0.4-fork.1...1.0.4-fork.2
+[1.0.4-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-waveform/compare/1.0.4-fork.2...1.0.4-fork.3

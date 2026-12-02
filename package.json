@@ -1,6 +1,6 @@
 {
 	"name": "@kitschpatrol/tweakpane-plugin-waveform",
-	"version": "1.0.4-fork.2",
+	"version": "1.0.4-fork.3",
 	"description": "Fork of tweakpane-plugin-waveform with build optimizations.",
 	"keywords": [
 		"npm-package",
