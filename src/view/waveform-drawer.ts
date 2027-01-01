@@ -20,18 +20,15 @@ export class CubicBézierDrawerProvider implements IWaveformDrawerProvider {
 
 	private controlPoint(
 		current: WaveformPoint,
-		previous: undefined | WaveformPoint,
-		next: undefined | WaveformPoint,
+		// When 'current' is the first or last point of the array, 'previous' or 'next' is undefined and defaults to 'current'
+		previous: WaveformPoint = current,
+		next: WaveformPoint = current,
 		reverse?: boolean,
 	): WaveformPoint {
-		// When 'current' is the first or last point of the array  'previous' or 'next' don't exist. Replace with 'current'
-		const a = previous ?? current
-		const b = next ?? current
-
 		const smoothing = 0.2
 
-		const lengthX = b[0] - a[0]
-		const lengthY = b[1] - a[1]
+		const lengthX = next[0] - previous[0]
+		const lengthY = next[1] - previous[1]
 
 		const length = Math.hypot(lengthX, lengthY) * smoothing
 		const angle = Math.atan2(lengthY, lengthX) + (reverse ? Math.PI : 0)
