@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.0.4-fork.4] - 2027-01-01
+
+### Maintenance
+
+- Update development dependencies, including `@kitschpatrol/shared-config` 8.16, `chagent` 0.11, `tsdown` and `@tsdown/css` 0.23.13, Sass, and Vite.
+- Reduce the minified bundled build from 7.58 to 6.83 kB and the minified lite build from 4.28 to 4.24 kB ([#2](https://github.com/kitschpatrol/tweakpane-plugin-waveform/pull/2)).
+- Update the pinned pnpm version to 12.31.0 and migrate the ESLint and Node.js type exceptions from `peerDependencyRules` to `:peer` overrides.
+- Allow `@emnapi/core` and `@emnapi/runtime` 2.0.0-rc.2 as peers of `@napi-rs/wasm-runtime` for `tombit`’s WebAssembly binding.
+- Override `glob` 10 with `glob` 15 for `@npmcli/map-workspaces`, `@npmcli/package-json`, and `unified-engine`.
+- Use default parameters for missing neighboring points in Bézier control point calculations without changing the rendered paths.
+- Remove the obsolete `ts/no-restricted-types` override and exempt the `css` export from automatic type annotation removal to preserve the bundled TypeScript declarations.
+- Add `napi` and `tombit` to the CSpell dictionary.
+- Update pinned GitHub Actions for CI, fork maintenance, releases, repository metadata sync, and dependency updates.
+- Use `git merge-base --is-ancestor` to verify that the tagged commit is on the default branch before creating a GitHub release.
+- Extend the copyright notice for fork modifications through 2027.
+
 ## [1.0.4-fork.3] - 2026-12-02
 
 ### Documentation
@@ -179,3 +195,4 @@ No notable changes.
 [1.0.4-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-waveform/compare/1.0.4-beta.3...1.0.4-fork.1
 [1.0.4-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-waveform/compare/1.0.4-fork.1...1.0.4-fork.2
 [1.0.4-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-waveform/compare/1.0.4-fork.2...1.0.4-fork.3
+[1.0.4-fork.4]: https://github.com/kitschpatrol/tweakpane-plugin-waveform/compare/1.0.4-fork.3...1.0.4-fork.4
